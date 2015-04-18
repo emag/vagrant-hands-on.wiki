@@ -5,7 +5,7 @@
 * [[01.Vagrant 環境構築]]
 * [[02.Apache httpd のプロビジョニング(Shell版)]]
 * 03.Apache httpd のプロビジョニング(Ansible版)
-* 05.Pacemaker のプロビジョニング
+* 04.Pacemaker のプロビジョニング
 
 ### 目的
 
